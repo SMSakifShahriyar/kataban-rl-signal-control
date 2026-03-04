@@ -1,0 +1,10 @@
+scenario,seed,controller,departed,arrived,mean_travel_time_s,mean_delay_s,throughput,teleports
+peak,1,rl_ppo,3923,3488,239.27,108.92,3488,0
+peak,1,fixed,3821,3173,356.21,228.78,3173,0
+peak,1,actuated,3936,3360,301.63,172.06,3360,0
+peak,2,rl_ppo,3921,3487,235.12,104.53,3487,0
+peak,2,fixed,3829,3175,360.27,232.22,3175,0
+peak,2,actuated,3930,3355,302.92,173.15,3355,0
+peak,3,rl_ppo,3920,3469,250.69,120.93,3469,0
+peak,3,fixed,3811,3164,359.1,231.61,3164,0
+peak,3,actuated,3951,3370,299.37,170.39,3370,0

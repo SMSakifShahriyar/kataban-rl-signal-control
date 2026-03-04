@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="kataban_joined_nomicros.net.xml"/>
+        <route-files value="demand/routes_oversat.rou.xml"/>
+        <additional-files value="tls_fixed.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+    <output>
+        <tripinfo-output value="tripinfo_oversat_fixed.xml"/>
+        <summary-output value="summary_oversat_fixed.xml"/>
+        <queue-output value="queue_oversat_fixed.xml"/>
+    </output>
+    <report>
+        <no-step-log value="true"/>
+    </report>
+</configuration>

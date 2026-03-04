@@ -1,0 +1,13 @@
+<viewsettings type="osg">
+    <delay value="20"/>
+    <scheme name="real world">
+        <opengl antialiase="1" dither="0"/>
+        <background backgroundColor="0.98,0.98,0.98"/>
+        <vehicles vehicleMode="8" vehicleQuality="3" minVehicleSize="1.00" vehicleExaggeration="1.00" showBlinker="1">
+            <colorScheme name="given/assigned type color">
+                <entry color="1.00,1.00,0.00"/>
+            </colorScheme>
+        </vehicles>
+        <persons personMode="2" personQuality="2" minPersonSize="1.00" personExaggeration="1.00"/>
+    </scheme>
+</viewsettings>

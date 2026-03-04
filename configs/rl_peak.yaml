@@ -1,0 +1,41 @@
+network:
+  net_file: kataban_joined_nomicros.net.xml
+routes:
+  offpeak: demand/routes_offpeak.rou.xml
+  peak: demand/routes_peak.rou.xml
+  oversat_stable: demand/routes_oversat_910.rou.xml
+simulation:
+  begin_time: 0
+  num_seconds: 3600
+  time_to_teleport: 300
+env:
+  delta_time: 5
+  yellow_time: 3
+  all_red_time: 2
+  min_green: 15
+  max_green: 60
+  reward_fn: queue
+  single_agent: true
+training:
+  seed: 1
+  total_timesteps: 40000
+  ppo:
+    learning_rate: 0.0003
+    n_steps: 1024
+    batch_size: 256
+    gamma: 0.99
+    gae_lambda: 0.95
+    ent_coef: 0.01
+    clip_range: 0.2
+    vf_coef: 0.5
+    max_grad_norm: 0.5
+  checkpoint_every: 10000
+paths:
+  model_dir: outputs/rl/peak/models
+  log_dir: outputs/rl/peak/logs
+  tensorboard_dir: outputs/rl/peak/tensorboard
+  eval_output_dir: outputs/rl/peak/eval
+  eval_csv: results/rl_peak_eval.csv
+evaluation:
+  scenario: peak
+  seeds: [1, 2, 3]
